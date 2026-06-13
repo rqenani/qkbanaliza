@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+qkb.db
+.deps_ok
+.env
+.venv/
+venv/
+*.pdf
